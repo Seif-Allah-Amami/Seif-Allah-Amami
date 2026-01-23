@@ -78,38 +78,7 @@ A **Qt & C++ application** designed to improve **waste collection and recycling 
 ---
 ---
 
-### 🚀 Featured Projects
 
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### 🎮 GameBridge  
-**Connected & Intelligent Gaming Platform**
-
-GameBridge is a community-driven gaming platform designed to bridge the gap between **indie game developers** and **players**.  
-It allows developers to showcase their games, receive feedback, and gain visibility, while players discover unique games, compete in tournaments, earn rewards, and help shape the games they love.
-
-**Key Features:**
-- 🕹️ Indie game discovery  
-- 💬 Player feedback & community interaction  
-- 🏆 Tournaments & rewards system  
-- 📊 Developer visibility & analytics  
-
-**Technologies Used:**  
-`Web Technologies • Databases • Community Systems`
-
-🔗 **GitHub Repository:**  
-👉 https://github.com/Seif-Allah-Amami/GameBridge *(update link if needed)*
-
-</td>
-</tr>
-</table>
-
-</div>
----
 
 ### 📊 GitHub Stats
 
