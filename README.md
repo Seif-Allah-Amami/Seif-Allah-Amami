@@ -16,7 +16,7 @@ I’m passionate about building projects, learning new technologies, and turning
 ---
 
 ## 🛠️ Technologies & Tools
-- **Languages:** C / C++ / SQL  
+- **Languages:** C / C++ / JavaScript/ PHP /SQL 
 - **Frameworks:** Qt  
 - **Databases:** Oracle, MySQL  
 - **Tools:** Git, GitHub, VS Code  
