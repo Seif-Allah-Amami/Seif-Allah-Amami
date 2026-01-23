@@ -6,7 +6,7 @@
 
 ## 📊 Data Science Student | AI & ML Enthusiast
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=650&lines=Data+Science+Student;AI+%7C+Machine+Learning+%7C+Python;Turning+Data+into+Insights)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=650&lines=Data+Science+Student;AI+%7C+Machine+Learning+%7C+Web+Development;Turning+Data+into+Insights)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Seif-Allah-Amami&label=Profile%20Views&color=6366f1&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/Seif-Allah-Amami?label=Followers&style=flat-square&color=8b5cf6)
@@ -20,51 +20,60 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-I’m **Seif-Allah Amami**, a **Data Science student** passionate about **Artificial Intelligence and Machine Learning** 🤖📈.  
-I enjoy working with data, discovering patterns, and building intelligent solutions that turn raw data into real value.
+I’m **Seif-Allah Amami**, a **Data Science student** passionate about **Artificial Intelligence, Machine Learning, and Web Technologies** 🚀.  
+I enjoy building smart systems, analyzing data, and developing applications that solve real-world problems.
 
-#### What I’m into:
+#### What I like working on:
 - 📊 **Data Analysis & Visualization**
 - 🤖 **Machine Learning & AI**
-- 🧠 **Problem Solving with Data**
-- 🚀 Continuous learning & self-improvement
-
-#### Currently:
-- 🌱 Learning **Machine Learning algorithms & Python tools**
-- 🔭 Working on **data-driven projects**
-- 📚 Improving skills in **statistics & AI foundations**
+- 🌐 **Web Development**
+- 🧠 **Problem Solving & Algorithms**
 
 ---
 
-### 🚀 Projects
-Some of my work includes:
-- 📈 **Data analysis & ML projects**
-- 🧠 **AI-based experiments**
-- 🛠️ Academic & personal projects  
+### 🚀 Featured Projects
 
-👉 Check my repositories to see more.
+#### 🎮 GameBridge – Connected & Intelligent Gaming Platform
+A community-driven gaming platform that connects **indie game developers** with **players**.  
+Developers can showcase games and collect feedback, while players discover games, compete, and earn rewards.
+
+**Tech used:**  
+`Web Technologies • Databases • Community Systems`
+
+🔗 *Check the repository for details*
+
+---
+
+#### ♻️ Smart Waste Management System
+A **Qt & C++ application** designed to improve **waste collection and recycling management** using smart planning and data handling.
+
+**Tech used:**  
+`C++ • Qt • Database Management`
+
+🔗 *Academic & real-world inspired project*
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages & Tools**
-
+#### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-**Data & AI**
-
+#### 🤖 Data & AI
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-**Tools**
-
+#### 🧰 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 ---
 
@@ -72,8 +81,8 @@ Some of my work includes:
 
 <div align="center">
 
-![Sayf's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Seif-Allah-Amami&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Seif-Allah-Amami&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Seif-Allah-Amami&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Seif-Allah-Amami&layout=compact&theme=tokyonight)
 
 </div>
 
