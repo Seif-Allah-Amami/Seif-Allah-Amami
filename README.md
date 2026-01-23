@@ -31,8 +31,7 @@ I enjoy building smart systems, analyzing data, and developing applications that
 
 ---
 
-### 🚀 Featured Projects
-
+### 
 <h2 align="center">🚀 Featured Projects</h2>
 
 <div align="center">
