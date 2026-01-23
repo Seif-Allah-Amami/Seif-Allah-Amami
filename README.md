@@ -76,12 +76,45 @@ A **Qt & C++ application** designed to improve **waste collection and recycling 
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 ---
+---
+
+### 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎮 GameBridge  
+**Connected & Intelligent Gaming Platform**
+
+GameBridge is a community-driven gaming platform designed to bridge the gap between **indie game developers** and **players**.  
+It allows developers to showcase their games, receive feedback, and gain visibility, while players discover unique games, compete in tournaments, earn rewards, and help shape the games they love.
+
+**Key Features:**
+- 🕹️ Indie game discovery  
+- 💬 Player feedback & community interaction  
+- 🏆 Tournaments & rewards system  
+- 📊 Developer visibility & analytics  
+
+**Technologies Used:**  
+`Web Technologies • Databases • Community Systems`
+
+🔗 **GitHub Repository:**  
+👉 https://github.com/Seif-Allah-Amami/GameBridge *(update link if needed)*
+
+</td>
+</tr>
+</table>
+
+</div>
+---
 
 ### 📊 GitHub Stats
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Seif-Allah-Amami&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Seif-Allah-Amami&layout=compact&theme=tokyonight)
 
 </div>
