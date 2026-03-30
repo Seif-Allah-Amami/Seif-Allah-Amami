@@ -54,19 +54,7 @@ I enjoy building smart systems, analyzing data, and developing applications that
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 ---
----
 
-
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Seif-Allah-Amami&layout=compact&theme=tokyonight)
-
-</div>
-
----
 
 ### 🤝 Let’s Connect
 
