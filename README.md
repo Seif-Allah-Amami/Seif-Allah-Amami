@@ -31,47 +31,6 @@ I enjoy building smart systems, analyzing data, and developing applications that
 
 ---
 
-### 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎮 GameBridge  
-**Connected & Intelligent Gaming Platform**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Database](https://img.shields.io/badge/Database-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-A community-driven gaming platform designed to bridge the gap between **indie game developers** and **players**.  
-Developers can showcase their games and collect feedback, while players discover new experiences, compete in tournaments, earn rewards, and shape the games they love.
-
-<a href="https://github.com/Seif-Allah-Amami/GameBridge">
-  <img src="https://img.shields.io/badge/Explore_Project-6366f1?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-#### ♻️ Smart Waste Management System
-A **Qt & C++ application** designed to improve **waste collection and recycling management** using smart planning and data handling.
-
-**Tech used:**  
-`C++ • Qt • Database Management`
-
-🔗 *Academic & real-world inspired project*
-
----
 
 ### 🛠️ Tech Stack
 
