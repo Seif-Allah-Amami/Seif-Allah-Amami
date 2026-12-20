@@ -4,7 +4,7 @@
 
 <div align="center">
 
-## 📊 Data Science Student | AI & ML Enthusiast
+## 📊 Data & Software Engineering Student | AI & ML
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=650&lines=Data+Science+Student;AI+%7C+Machine+Learning+%7C+Web+Development;Turning+Data+into+Insights)](https://git.io/typing-svg)
 
@@ -45,6 +45,16 @@ I enjoy building smart systems, analyzing data, and developing applications that
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
+#### 🌐 Web Frameworks
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+#### 🗄️ Database & DevOps
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-6366F1?style=for-the-badge&logo=githubactions&logoColor=white)
+
 #### 🤖 Data & AI
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -64,7 +74,9 @@ I enjoy building smart systems, analyzing data, and developing applications that
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Seif-Allah-Amami)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seif-allah-amami-417645231/)
+[![Plutotech](https://img.shields.io/badge/Plutotech-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://plutotech.me)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@plutotech.me)
 
 </div>
 
