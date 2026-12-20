@@ -28,7 +28,10 @@ I enjoy building smart systems, analyzing data, and developing applications that
 - 🤖 **Machine Learning & AI**
 - 🌐 **Web Development**
 - 🧠 **Problem Solving & Algorithms**
-
+  
+#### 🔭 Currently:
+- 🛒 Building a full **e-commerce infrastructure** with **Next.js** and **Django**
+- 💼 Running **[Plutotech](https://plutotech.me)**, my web studio, where clients can contact me for their projects
 ---
 
 
