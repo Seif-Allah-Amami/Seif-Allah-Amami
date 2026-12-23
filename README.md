@@ -20,7 +20,7 @@
 
 <img align="right" width="340px" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-I’m **Seif-Allah Amami**, a **Data Science student** passionate about **Artificial Intelligence, Machine Learning, and Web Technologies** 🚀.  
+I’m **Seif-Allah Amami**, a **Data & Software Engineering Student** passionate about **Artificial Intelligence, Machine Learning, and Web Technologies** 🚀.  
 I enjoy building smart systems, analyzing data, and developing applications that solve real-world problems.
 
 #### What I like working on:
